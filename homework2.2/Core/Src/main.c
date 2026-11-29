@@ -70,8 +70,8 @@ int main(void)
   double duty_led = 0;
   uint16_t arr_led = 0;
   uint16_t ccr_led = 0;
-  uint16_t ccr_dj = 100;
-  uint16_t fx = 3;
+  int16_t ccr_dj = 50;
+  int16_t fx = 1;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -96,7 +96,7 @@ int main(void)
   MX_TIM4_Init();
   /* USER CODE BEGIN 2 */
 	HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
-	__HAL_TIM_SET_COMPARE(&htim4, TIM_CHANNEL_3, 100);
+	__HAL_TIM_SET_COMPARE(&htim4, TIM_CHANNEL_3, 50);
   HAL_TIM_PWM_Start(&htim4, TIM_CHANNEL_3);
 	
   /* USER CODE END 2 */
@@ -106,7 +106,7 @@ int main(void)
   while (1)
   {
     t = HAL_GetTick() * 0.001;
-    duty_led = 0.5 * cos(3.14 * t) + 0.5;
+    duty_led = 0.5 - 0.5 * cos(3.1415926 * t);
     arr_led = __HAL_TIM_GET_AUTORELOAD(&htim2);
     ccr_led = duty_led * (arr_led + 1);
 		
@@ -116,16 +116,18 @@ int main(void)
     
 		ccr_dj = ccr_dj + fx;
 		
-    if(ccr_dj >= 760)
-    { 
+    if(ccr_dj >= 250)
+    {
+      ccr_dj = 250;
       fx = -1;
     }
-    else if(ccr_dj <= 100)
+    else if(ccr_dj <= 50)
     {
+      ccr_dj = 50;
       fx = 1;
     }
-
-    HAL_Delay(5);
+		
+    HAL_Delay(10);
 
     /* USER CODE END WHILE */
 

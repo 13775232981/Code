@@ -37,7 +37,7 @@ Section Cross References
     main.o(i.main) refers to dmul.o(x$fpl$dmul) for __aeabi_dmul
     main.o(i.main) refers to cos.o(i.cos) for cos
     main.o(i.main) refers to scalbn.o(x$fpl$scalbn) for __ARM_scalbn
-    main.o(i.main) refers to daddsub_clz.o(x$fpl$dadd) for __aeabi_dadd
+    main.o(i.main) refers to daddsub_clz.o(x$fpl$drsb) for __aeabi_drsub
     main.o(i.main) refers to dfixu.o(x$fpl$dfixu) for __aeabi_d2uiz
     main.o(i.main) refers to stm32f1xx_hal.o(i.HAL_Delay) for HAL_Delay
     main.o(i.main) refers to tim.o(.bss) for htim2
