@@ -116,13 +116,13 @@ int main(void)
     
 		ccr_dj = ccr_dj + fx;
 		
-    if(ccr_dj >= 500)
-    {
-      fx = -3;
+    if(ccr_dj >= 760)
+    { 
+      fx = -1;
     }
     else if(ccr_dj <= 100)
     {
-      fx = 3;
+      fx = 1;
     }
 
     HAL_Delay(5);
