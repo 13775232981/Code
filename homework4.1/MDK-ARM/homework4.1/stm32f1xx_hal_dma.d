@@ -6,14 +6,14 @@ homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Include/core_cm3.h
-homework4.1\stm32f1xx_hal_dma.o: D:\college\G one\ckyf new\MDK543\Core\ARM\ARMCC\Bin\..\include\stdint.h
+homework4.1\stm32f1xx_hal_dma.o: D:\college\Gone\ckyfnew\MDKARM\Core\ARM\ARMCC\Bin\..\include\stdint.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Include/cmsis_version.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
-homework4.1\stm32f1xx_hal_dma.o: D:\college\G one\ckyf new\MDK543\Core\ARM\ARMCC\Bin\..\include\stddef.h
+homework4.1\stm32f1xx_hal_dma.o: D:\college\Gone\ckyfnew\MDKARM\Core\ARM\ARMCC\Bin\..\include\stddef.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
 homework4.1\stm32f1xx_hal_dma.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h

@@ -473,11 +473,11 @@ ARM Macro Assembler    Page 8
               00000000 
 Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M3 --apcs=interw
 ork --depend=homework4.1\startup_stm32f103xb.d -ohomework4.1\startup_stm32f103x
-b.o -I.\RTE\_homework4.1 -I"D:\college\G one\ckyf new\MDK543\Pack\ARM\CMSIS\6.4
-.0\CMSIS\Core\Include" -I"D:\college\G one\ckyf new\MDK543\Pack\Keil\STM32F1xx_
-DFP\2.4.0\Device\Include" --predefine="__UVISION_VERSION SETA 543" --predefine=
-"STM32F10X_MD SETA 1" --predefine="_RTE_ SETA 1" --list=startup_stm32f103xb.lst
- startup_stm32f103xb.s
+b.o -I.\RTE\_homework4.1 -ID:\college\Gone\ckyfnew\MDKARM\Pack\ARM\CMSIS\6.2.0\
+CMSIS\Core\Include -ID:\college\Gone\ckyfnew\MDKARM\Pack\Keil\STM32F1xx_DFP\2.4
+.0\Device\Include --predefine="__UVISION_VERSION SETA 543" --predefine="STM32F1
+0X_MD SETA 1" --predefine="_RTE_ SETA 1" --list=startup_stm32f103xb.lst startup
+_stm32f103xb.s
 
 
 
